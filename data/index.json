@@ -1,0 +1,119 @@
+{
+  "schema": "se-verification-judicial-record-index-1",
+  "verifier_id": "se-verification-judicial-record",
+  "verifier_version": "0.1.0",
+  "depends_on": {
+    "structural_explainability": "0.1.0",
+    "accountable_record": "0.1.0",
+    "judicial_record": "0.1.0"
+  },
+  "check_classes": [
+    "structural",
+    "mapping",
+    "engineering"
+  ],
+  "checks": [
+    {
+      "id": "SVJR.CHECK.ATTESTATION.PRESENT",
+      "class": "structural",
+      "derives_from": ["AR.ATTESTATION"],
+      "description": "Attestation records are present for records that require them."
+    },
+    {
+      "id": "SVJR.CHECK.AUTHORITY_NON_DERIVATION",
+      "class": "structural",
+      "derives_from": ["JR.COLLAPSE.PROHIBITED"],
+      "description": "Authority labels, citation records, and review status records do not imply correctness."
+    },
+    {
+      "id": "SVJR.CHECK.CITATION_DEPENDENCY_SEPARATION",
+      "class": "structural",
+      "derives_from": ["JR.COLLAPSE.PROHIBITED", "JR.CITATION.RECORD"],
+      "description": "Citation records and dependency records are maintained as distinct types."
+    },
+    {
+      "id": "SVJR.CHECK.CLAIM_HOLDING_SEPARATION",
+      "class": "structural",
+      "derives_from": ["JR.COLLAPSE.PROHIBITED", "JR.CLAIM.RECORD", "JR.HOLDING.RECORD"],
+      "description": "Claim records and holding records are maintained as distinct types."
+    },
+    {
+      "id": "SVJR.CHECK.COLLAPSE_PROHIBITED",
+      "class": "structural",
+      "derives_from": ["AR.COLLAPSE.PROHIBITED", "JR.COLLAPSE.PROHIBITED"],
+      "description": "No record asserts membership in categories whose separation is required."
+    },
+    {
+      "id": "SVJR.CHECK.CONFORMANCE.AR",
+      "class": "structural",
+      "derives_from": ["JR.CONFORMANCE.AR.REQUIRED"],
+      "description": "Exported system declares AR conformance and version."
+    },
+    {
+      "id": "SVJR.CHECK.CONFORMANCE.SE",
+      "class": "structural",
+      "derives_from": ["JR.CONFORMANCE.SE.REQUIRED", "AR.CONFORMANCE.SE.REQUIRED"],
+      "description": "Exported system declares SE conformance."
+    },
+    {
+      "id": "SVJR.CHECK.EXPLANATION_NON_AUTHORITATIVE",
+      "class": "structural",
+      "derives_from": ["AR.EXPLANATION.RECORD", "JR.COLLAPSE.PROHIBITED"],
+      "description": "Explanation records are derived views, not authoritative substrate."
+    },
+    {
+      "id": "SVJR.CHECK.EXPORT_BUNDLE_INTEGRITY",
+      "class": "engineering",
+      "derives_from": ["AR.EXPORT.BUNDLE"],
+      "description": "Export bundle satisfies AR.EXPORT.BUNDLE requirements."
+    },
+    {
+      "id": "SVJR.CHECK.IDENTITY_RECORD_DECLARED",
+      "class": "structural",
+      "derives_from": ["AR.IDENTITY.RECORD"],
+      "description": "Identity-bearing records are declared and use stable identifiers."
+    },
+    {
+      "id": "SVJR.CHECK.INTERPRETATION_NON_MUTATING",
+      "class": "structural",
+      "derives_from": ["AR.INTERPRETATION.RECORD", "AR.CONFORMANCE.IB.REQUIRED"],
+      "description": "Interpretation records do not modify substrate records."
+    },
+    {
+      "id": "SVJR.CHECK.LATER_TREATMENT_ADDITIVE",
+      "class": "structural",
+      "derives_from": ["JR.LATER_TREATMENT.RECORD", "JR.COLLAPSE.PROHIBITED"],
+      "description": "Later treatment is recorded additively and does not modify treated records."
+    },
+    {
+      "id": "SVJR.CHECK.MAJORITY_CLAIM_NON_COMMITMENT",
+      "class": "structural",
+      "derives_from": ["JR.COLLAPSE.PROHIBITED"],
+      "description": "Majority opinion claims are not recorded as system commitments."
+    },
+    {
+      "id": "SVJR.CHECK.PROVENANCE.PRESENT",
+      "class": "structural",
+      "derives_from": ["AR.PROVENANCE"],
+      "description": "Provenance records are present for records that require them."
+    },
+    {
+      "id": "SVJR.CHECK.RECORD_TYPE_DECLARED",
+      "class": "structural",
+      "derives_from": ["AR", "JR"],
+      "description": "Each record declares its record type."
+    },
+    {
+      "id": "SVJR.CHECK.SOURCE_TRACEABILITY",
+      "class": "structural",
+      "derives_from": ["AR.SOURCE.RECORD", "JR.SOURCE_SPAN.REFERENCE"],
+      "description": "Source-backed records reference their sources through stable identifiers."
+    },
+    {
+      "id": "SVJR.CHECK.VERSIONING",
+      "class": "structural",
+      "derives_from": ["AR.VERSIONING", "JR.VERSIONING"],
+      "description": "Exported system declares AR, JR, and implementing system versions."
+    }
+  ]
+}

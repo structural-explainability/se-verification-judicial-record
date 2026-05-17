@@ -1,0 +1,56 @@
+{
+  "schema": "judicial-record-bundle-1",
+  "bundle_id": "jr-bundle:invalid-citation-dependency-collapse",
+  "generated_at": "2026-05-16",
+  "versions": {
+    "judicial_record": "0.1.0",
+    "accountable_record": "0.1.0",
+    "implementing_system": "0.1.0"
+  },
+  "conformance": {
+    "jr": true,
+    "ar": true,
+    "se": true
+  },
+  "manifest": {
+    "record_count": 3,
+    "record_type_counts": {
+      "source_record": 1,
+      "citation_record": 1,
+      "dependency_record": 1
+    }
+  },
+  "records": [
+    {
+      "id": "source:opinion:test-001",
+      "record_type": "source_record",
+      "source_type": "judicial_opinion",
+      "title": "Example Opinion",
+      "source_url": "https://example.invalid/judicial/opinion/test-001",
+      "retrieved_at": "2026-05-16"
+    },
+    {
+      "id": "citation:test-001:citation-001",
+      "record_type": "citation_record",
+      "citing_record_ref": "opinion:test-001:majority",
+      "cited_authority_ref": "case:test-prior-001",
+      "citation_text": "Example Prior Case",
+      "dependency_type": "declared_reliance",
+      "dependent_record_ref": "holding:test-001:holding-001",
+      "depended_upon_record_ref": "case:test-prior-001",
+      "basis": "This field belongs on a dependency record, not a citation record.",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "dependency:test-001:dependency-001",
+      "record_type": "dependency_record",
+      "dependency_type": "declared_reliance",
+      "basis": "This dependency is intentionally malformed because required references are missing.",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    }
+  ]
+}

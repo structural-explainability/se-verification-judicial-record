@@ -1,0 +1,46 @@
+{
+  "schema": "se-verification-judicial-record-report-1",
+  "report_id": "svjr-report:aa360e56-9198-42df-89af-cc06f33ccc87",
+  "generated_at": "2026-05-17T00:07:59.995181+00:00",
+  "verifier": {
+    "id": "se-verification-judicial-record",
+    "version": "0.1.1.dev0+d20260517"
+  },
+  "verified_bundle": {
+    "bundle_id": "jr-bundle:test",
+    "bundle_schema": "judicial-record-bundle-1",
+    "bundle_versions": {
+      "judicial_record": "0.1.0",
+      "accountable_record": "0.1.0"
+    }
+  },
+  "summary": {
+    "checks_run": 2,
+    "checks_passed": 2,
+    "checks_failed": 0,
+    "checks_inapplicable": 0
+  },
+  "results": [
+    {
+      "check_id": "SVJR.CHECK.CONFORMANCE.AR",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CONFORMANCE.AR.REQUIRED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.CONFORMANCE.SE",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CONFORMANCE.SE.REQUIRED",
+        "AR.CONFORMANCE.SE.REQUIRED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    }
+  ]
+}

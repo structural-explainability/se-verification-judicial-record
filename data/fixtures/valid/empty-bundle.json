@@ -1,0 +1,20 @@
+{
+  "schema": "judicial-record-bundle-1",
+  "bundle_id": "jr-bundle:valid-empty",
+  "generated_at": "2026-05-16",
+  "versions": {
+    "judicial_record": "0.1.0",
+    "accountable_record": "0.1.0",
+    "implementing_system": "0.1.0"
+  },
+  "conformance": {
+    "jr": true,
+    "ar": true,
+    "se": true
+  },
+  "manifest": {
+    "record_count": 0,
+    "record_type_counts": {}
+  },
+  "records": []
+}

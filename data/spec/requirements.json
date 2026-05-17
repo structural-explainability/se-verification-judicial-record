@@ -1,0 +1,156 @@
+{
+  "schema": "se-boundary-requirements-1",
+  "spec": {
+    "id": "SVJR",
+    "name": "SE Verification for Judicial Record",
+    "version": "0.1.0",
+    "status": "working-draft"
+  },
+  "requirements": [
+    {
+      "id": "SVJR.CHECK.AE_MAPPING_WHEN_DECLARED",
+      "note": "Verifies Accountable Entities mappings when required by the verification profile or",
+      "normative_source": "SPEC.md#SVJR.CHECK.AE_MAPPING_WHEN_DECLARED"
+    },
+    {
+      "id": "SVJR.CHECK.ATTESTATION.PRESENT",
+      "note": "Verifies required attestation records when attestation is required by a record type,",
+      "normative_source": "SPEC.md#SVJR.CHECK.ATTESTATION.PRESENT"
+    },
+    {
+      "id": "SVJR.CHECK.AUTHORITY_NON_DERIVATION",
+      "note": "Verifies that authority labels, citation records, and review status records are not",
+      "normative_source": "SPEC.md#SVJR.CHECK.AUTHORITY_NON_DERIVATION"
+    },
+    {
+      "id": "SVJR.CHECK.CITATION_DEPENDENCY_SEPARATION",
+      "note": "Verifies that citation records and dependency records remain distinct.",
+      "normative_source": "SPEC.md#SVJR.CHECK.CITATION_DEPENDENCY_SEPARATION"
+    },
+    {
+      "id": "SVJR.CHECK.CLAIM_HOLDING_SEPARATION",
+      "note": "Verifies that claim records and holding records remain distinct.",
+      "normative_source": "SPEC.md#SVJR.CHECK.CLAIM_HOLDING_SEPARATION"
+    },
+    {
+      "id": "SVJR.CHECK.COLLAPSE_PROHIBITED",
+      "note": "Verifies that records do not collapse categories whose separation is required by AR or JR.",
+      "normative_source": "SPEC.md#SVJR.CHECK.COLLAPSE_PROHIBITED"
+    },
+    {
+      "id": "SVJR.CHECK.CONFORMANCE.AR",
+      "note": "Verifies that the exported system declares conformance with AR and identifies the AR version.",
+      "normative_source": "SPEC.md#SVJR.CHECK.CONFORMANCE.AR"
+    },
+    {
+      "id": "SVJR.CHECK.CONFORMANCE.SE",
+      "note": "Verifies that the exported system declares conformance with SE.",
+      "normative_source": "SPEC.md#SVJR.CHECK.CONFORMANCE.SE"
+    },
+    {
+      "id": "SVJR.CHECK.DEPENDENCY_NON_VALIDITY",
+      "note": "Verifies that dependency records are not used to imply legal validity, correctness,",
+      "normative_source": "SPEC.md#SVJR.CHECK.DEPENDENCY_NON_VALIDITY"
+    },
+    {
+      "id": "SVJR.CHECK.EP_MAPPING_WHEN_DECLARED",
+      "note": "Verifies Evolution Protocol mappings when required by the verification profile or",
+      "normative_source": "SPEC.md#SVJR.CHECK.EP_MAPPING_WHEN_DECLARED"
+    },
+    {
+      "id": "SVJR.CHECK.EXPLANATION_NON_AUTHORITATIVE",
+      "note": "Verifies that explanation records are derived views and not authoritative substrate.",
+      "normative_source": "SPEC.md#SVJR.CHECK.EXPLANATION_NON_AUTHORITATIVE"
+    },
+    {
+      "id": "SVJR.CHECK.EXPORT_BUNDLE_INTEGRITY",
+      "note": "Verifies AR export bundle integrity and associated engineering requirements.",
+      "normative_source": "SPEC.md#SVJR.CHECK.EXPORT_BUNDLE_INTEGRITY"
+    },
+    {
+      "id": "SVJR.CHECK.HOLDING_CURRENT_STATUS_NON_ASSERTION",
+      "note": "Verifies that holding records do not assert current controlling status in later contexts",
+      "normative_source": "SPEC.md#SVJR.CHECK.HOLDING_CURRENT_STATUS_NON_ASSERTION"
+    },
+    {
+      "id": "SVJR.CHECK.IDENTITY_RECORD_DECLARED",
+      "note": "Verifies that identity-bearing records are declared and use stable identifiers.",
+      "normative_source": "SPEC.md#SVJR.CHECK.IDENTITY_RECORD_DECLARED"
+    },
+    {
+      "id": "SVJR.CHECK.INTERPRETATION_NON_MUTATING",
+      "note": "Verifies that interpretation records do not modify substrate records.",
+      "normative_source": "SPEC.md#SVJR.CHECK.INTERPRETATION_NON_MUTATING"
+    },
+    {
+      "id": "SVJR.CHECK.LATER_TREATMENT_ADDITIVE",
+      "note": "Verifies that later treatment records are additive and do not modify treated records.",
+      "normative_source": "SPEC.md#SVJR.CHECK.LATER_TREATMENT_ADDITIVE"
+    },
+    {
+      "id": "SVJR.CHECK.MAJORITY_CLAIM_NON_COMMITMENT",
+      "note": "Verifies that majority opinion claims are recorded as attributable claims rather than system commitments.",
+      "normative_source": "SPEC.md#SVJR.CHECK.MAJORITY_CLAIM_NON_COMMITMENT"
+    },
+    {
+      "id": "SVJR.CHECK.PROVENANCE.PRESENT",
+      "note": "Verifies required provenance records when provenance is required by a record type,",
+      "normative_source": "SPEC.md#SVJR.CHECK.PROVENANCE.PRESENT"
+    },
+    {
+      "id": "SVJR.CHECK.RECORD_TYPE_DECLARED",
+      "note": "Verifies that each record declares a recognized record type.",
+      "normative_source": "SPEC.md#SVJR.CHECK.RECORD_TYPE_DECLARED"
+    },
+    {
+      "id": "SVJR.CHECK.REVIEW_STATUS_DECLARED",
+      "note": "Verifies required review status records or fields where required by JR or",
+      "normative_source": "SPEC.md#SVJR.CHECK.REVIEW_STATUS_DECLARED"
+    },
+    {
+      "id": "SVJR.CHECK.SOURCE_TRACEABILITY",
+      "note": "Verifies that source-backed records reference sources through stable identifiers.",
+      "normative_source": "SPEC.md#SVJR.CHECK.SOURCE_TRACEABILITY"
+    },
+    {
+      "id": "SVJR.CHECK.VERSIONING",
+      "note": "Verifies that the exported system declares required AR, JR, and implementing-system versions.",
+      "normative_source": "SPEC.md#SVJR.CHECK.VERSIONING"
+    },
+    {
+      "id": "SVJR.CONFORMANCE.AR.REQUIRED",
+      "note": "States that SVJR conforms to the Accountable Record specification.",
+      "normative_source": "SPEC.md#SVJR.CONFORMANCE.AR.REQUIRED"
+    },
+    {
+      "id": "SVJR.CONFORMANCE.JR.REQUIRED",
+      "note": "States that SVJR conforms to the Judicial Record specification.",
+      "normative_source": "SPEC.md#SVJR.CONFORMANCE.JR.REQUIRED"
+    },
+    {
+      "id": "SVJR.CONFORMANCE.SE.REQUIRED",
+      "note": "States that SVJR conforms to the Structural Explainability specification.",
+      "normative_source": "SPEC.md#SVJR.CONFORMANCE.SE.REQUIRED"
+    },
+    {
+      "id": "SVJR.DEFINITION.CORE",
+      "note": "Defines SVJR as the SE verification profile for judicial accountable record systems.",
+      "normative_source": "SPEC.md#SVJR.DEFINITION.CORE"
+    },
+    {
+      "id": "SVJR.REPORT.STRUCTURE",
+      "note": "Defines required structure for SVJR verification reports.",
+      "normative_source": "SPEC.md#SVJR.REPORT.STRUCTURE"
+    },
+    {
+      "id": "SVJR.SCOPE.EXCLUSIONS",
+      "note": "Defines what SVJR explicitly does not verify or determine.",
+      "normative_source": "SPEC.md#SVJR.SCOPE.EXCLUSIONS"
+    },
+    {
+      "id": "SVJR.VERSIONING",
+      "note": "Defines versioning requirements for the SVJR verification profile.",
+      "normative_source": "SPEC.md#SVJR.VERSIONING"
+    }
+  ]
+}

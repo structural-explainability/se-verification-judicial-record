@@ -1,0 +1,45 @@
+{
+  "schema": "svjr-bundle-fixture-index-1",
+  "valid": [
+    {
+      "path": "data/fixtures/bundles/valid/empty-bundle.json",
+      "expected_failed_checks": []
+    },
+    {
+      "path": "data/fixtures/bundles/valid/minimal-judicial-record-bundle.json",
+      "expected_failed_checks": []
+    }
+  ],
+  "invalid": [
+    {
+      "path": "data/fixtures/bundles/invalid/missing-implementing-system-version.json",
+      "expected_failed_checks": [
+        "SVJR.CHECK.VERSIONING"
+      ]
+    },
+    {
+      "path": "data/fixtures/bundles/invalid/manifest-count-mismatch.json",
+      "expected_failed_checks": [
+        "SVJR.CHECK.EXPORT_BUNDLE_INTEGRITY"
+      ]
+    },
+    {
+      "path": "data/fixtures/bundles/invalid/unresolved-source-reference.json",
+      "expected_failed_checks": [
+        "SVJR.CHECK.SOURCE_TRACEABILITY"
+      ]
+    },
+    {
+      "path": "data/fixtures/bundles/invalid/citation-dependency-collapse.json",
+      "expected_failed_checks": [
+        "SVJR.CHECK.CITATION_DEPENDENCY_SEPARATION"
+      ]
+    },
+    {
+      "path": "data/fixtures/bundles/invalid/claim-holding-collapse.json",
+      "expected_failed_checks": [
+        "SVJR.CHECK.CLAIM_HOLDING_SEPARATION"
+      ]
+    }
+  ]
+}

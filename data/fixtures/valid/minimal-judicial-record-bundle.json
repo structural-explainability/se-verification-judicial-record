@@ -1,0 +1,112 @@
+{
+  "schema": "judicial-record-bundle-1",
+  "bundle_id": "jr-bundle:valid-minimal",
+  "generated_at": "2026-05-16",
+  "versions": {
+    "judicial_record": "0.1.0",
+    "accountable_record": "0.1.0",
+    "implementing_system": "0.1.0"
+  },
+  "conformance": {
+    "jr": true,
+    "ar": true,
+    "se": true
+  },
+  "manifest": {
+    "record_count": 8,
+    "record_type_counts": {
+      "source_record": 1,
+      "case_record": 1,
+      "decision_record": 1,
+      "opinion_record": 1,
+      "claim_record": 1,
+      "holding_record": 1,
+      "citation_record": 1,
+      "dependency_record": 1
+    }
+  },
+  "records": [
+    {
+      "id": "source:opinion:test-001",
+      "record_type": "source_record",
+      "source_type": "judicial_opinion",
+      "title": "Example Opinion",
+      "source_url": "https://example.invalid/judicial/opinion/test-001",
+      "retrieved_at": "2026-05-16"
+    },
+    {
+      "id": "case:test-001",
+      "record_type": "case_record",
+      "caption": "Example v. Example",
+      "court": "Example Court",
+      "docket_number": "TEST-001",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "decision:test-001",
+      "record_type": "decision_record",
+      "case_ref": "case:test-001",
+      "deciding_court": "Example Court",
+      "decision_date": "2026-05-16",
+      "disposition": "affirmed",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "opinion:test-001:majority",
+      "record_type": "opinion_record",
+      "decision_ref": "decision:test-001",
+      "opinion_type": "majority",
+      "author": "Example Judge",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "claim:test-001:claim-001",
+      "record_type": "claim_record",
+      "opinion_ref": "opinion:test-001:majority",
+      "claim_text": "The example rule applies to the example facts.",
+      "source_span_ref": "source:opinion:test-001#span-001",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "holding:test-001:holding-001",
+      "record_type": "holding_record",
+      "decision_ref": "decision:test-001",
+      "holding_text": "The example judgment is affirmed.",
+      "source_span_ref": "source:opinion:test-001#span-002",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "citation:test-001:citation-001",
+      "record_type": "citation_record",
+      "citing_record_ref": "opinion:test-001:majority",
+      "cited_authority_ref": "case:test-prior-001",
+      "citation_text": "Example Prior Case",
+      "source_span_ref": "source:opinion:test-001#span-003",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "dependency:test-001:dependency-001",
+      "record_type": "dependency_record",
+      "dependent_record_ref": "holding:test-001:holding-001",
+      "depended_upon_record_ref": "case:test-prior-001",
+      "dependency_type": "declared_reliance",
+      "basis": "The opinion expressly relies on the cited prior case for the stated rule.",
+      "source_span_ref": "source:opinion:test-001#span-004",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    }
+  ]
+}

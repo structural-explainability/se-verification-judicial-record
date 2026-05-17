@@ -1,0 +1,99 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# se-verification-judicial-record
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_url = "https://github.com/structural-explainability/se-manifest-schema/blob/main/manifest-schema.toml"
+
+# === Identity ===
+
+[meta]
+purpose = "To make explicit the boundaries, responsibilities, and expectations of this repository relative to others."
+
+[repo]
+name = "se-verification-judicial-record"
+org = "structural-explainability"
+class = "verification"
+kind = "judicial-record-verifier"
+status = "active"
+since = "2026"
+summary = "Provides SE verification checks for judicial accountable record systems."
+
+[layer]
+space = "SE"
+role = "verification"
+
+# === Dependencies ===
+
+[depends]
+required = [
+  "structural-explainability/accountable-record-spec@main",
+  "structural-explainability/judicial-record-spec@main",
+  "structural-explainability/spec-se@main",
+  "structural-explainability/spec-ae@main",
+  "structural-explainability/spec-ep@main",
+  "structural-explainability/spec-gb@main",
+  "structural-explainability/spec-ib@main",
+  "structural-explainability/spec-cee@main",
+]
+optional = []
+
+# === Provided artifacts ===
+
+[provides]
+artifacts = [
+  "README.md",
+  "VERIFICATION_RULES.md",
+  "FAILURE_MODES.md",
+  "SE_ALIGNMENT.md",
+  "data/verification",
+  "data/reports",
+]
+
+# === Scope ===
+
+[scope]
+includes = [
+  "SE verification profile for judicial record systems",
+  "judicial record conformance checks",
+  "failure-mode checks for judicial record category collapse",
+  "verification reports with traceability to SE constraints",
+  "checks for citation, dependency, treatment, interpretation, explanation, and authority separation",
+]
+
+excludes = [
+  "legal advice",
+  "legal correctness determination",
+  "binding authority determination",
+  "court record publication",
+  "judicial record ingestion",
+  "domain system implementation",
+  "replacement of legal research platforms or legal citators",
+]
+
+# === Validation ===
+
+[validation]
+entrypoint = "uv run se-verification-judicial-record-validate"
+export_check_entrypoint = "uv run se-verification-judicial-record-export --check"
+reference_entrypoint = "uv run se-verification-judicial-record-ref-validate"
+strict_entrypoint = "uv run se-verification-judicial-record-validate --strict"
+tag_entrypoint = "uv run python -m se_manifest_schema validate --strict --require-tag"
+
+# === Behavior / governance ===
+
+[naming]
+pattern = "se-verification-*-record"
+
+[governance]
+authority = "structural-explainability"
+
+# === External references ===
+
+[citation]
+cff = "CITATION.cff"
+preferred = "software"
+
+[traceability]
+identifier_map = "structural-explainability/se-verification-judicial-record/VERIFICATION_RULES.md"

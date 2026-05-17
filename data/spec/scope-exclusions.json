@@ -1,0 +1,20 @@
+{
+  "schema": "se-boundary-scope-exclusions-1",
+  "spec": {
+    "id": "SVJR",
+    "name": "SE Verification for Judicial Record",
+    "version": "0.1.0",
+    "status": "working-draft"
+  },
+  "excluded": [
+    "legal advice",
+    "legal correctness",
+    "binding authority",
+    "judicial legitimacy",
+    "judicial record ingestion",
+    "court record publication",
+    "legal research replacement",
+    "domain record implementation",
+    "source data hosting"
+  ]
+}

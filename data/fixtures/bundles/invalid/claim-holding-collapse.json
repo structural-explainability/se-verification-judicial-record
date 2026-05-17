@@ -1,0 +1,52 @@
+{
+  "schema": "judicial-record-bundle-1",
+  "bundle_id": "jr-bundle:invalid-claim-holding-collapse",
+  "generated_at": "2026-05-16",
+  "versions": {
+    "judicial_record": "0.1.0",
+    "accountable_record": "0.1.0",
+    "implementing_system": "0.1.0"
+  },
+  "conformance": {
+    "jr": true,
+    "ar": true,
+    "se": true
+  },
+  "manifest": {
+    "record_count": 3,
+    "record_type_counts": {
+      "source_record": 1,
+      "claim_record": 1,
+      "holding_record": 1
+    }
+  },
+  "records": [
+    {
+      "id": "source:opinion:test-001",
+      "record_type": "source_record",
+      "source_type": "judicial_opinion",
+      "title": "Example Opinion",
+      "source_url": "https://example.invalid/judicial/opinion/test-001",
+      "retrieved_at": "2026-05-16"
+    },
+    {
+      "id": "claim:test-001:claim-001",
+      "record_type": "claim_record",
+      "opinion_ref": "opinion:test-001:majority",
+      "claim_text": "The example rule applies to the example facts.",
+      "holding_text": "This field belongs on a holding record, not a claim record.",
+      "controlling_status": "controlling",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    },
+    {
+      "id": "holding:test-001:holding-001",
+      "record_type": "holding_record",
+      "holding_text": "This holding is intentionally malformed because decision_ref is missing.",
+      "source_refs": [
+        "source:opinion:test-001"
+      ]
+    }
+  ]
+}
