@@ -1,14 +1,14 @@
 """Tests for SPEC.md requirement coverage."""
 
-from se_verification_judicial_recordspec_config import SPEC_CONFIG
-from se_verification_judicial_recordutils.extractor_utils import (
+from se_verification_judicial_record.spec_config import SPEC_CONFIG
+from se_verification_judicial_record.utils.extractor_utils import (
     assert_alphabetical_order,
     assert_exact_identifier_coverage,
     extract_heading_identifiers,
     extract_identifier_notes,
 )
-from se_verification_judicial_recordutils.load_utils import load_text
-from se_verification_judicial_recordutils.path_utils import repo_root
+from se_verification_judicial_record.utils.load_utils import load_text
+from se_verification_judicial_record.utils.path_utils import repo_root
 
 
 def test_spec_covers_all_canonical_identifiers() -> None:

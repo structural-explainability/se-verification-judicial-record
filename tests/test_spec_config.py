@@ -1,6 +1,6 @@
 """Tests for specification configuration."""
 
-from se_verification_judicial_recordspec_config import SPEC_CONFIG
+from se_verification_judicial_record.spec_config import SPEC_CONFIG
 
 
 def test_spec_config_has_export_schemas() -> None:
@@ -20,6 +20,6 @@ def test_spec_config_has_markdown_file_names() -> None:
 
 def test_spec_config_has_required_identity() -> None:
     """Spec config exposes required identity fields."""
-    assert SPEC_CONFIG.spec_id == "AR"
-    assert SPEC_CONFIG.spec_name == "Accountable Record"
+    assert SPEC_CONFIG.spec_id == "SVJR"
+    assert SPEC_CONFIG.spec_name == "SE Verification for Judicial Record"
     assert SPEC_CONFIG.spec_status == "working-draft"

@@ -193,6 +193,9 @@ uv run se-ref-validate
 uv run se-validate --strict
 
 # run verification tests
+uv run se-verify data/fixtures/bundles/valid/empty-bundle.json
+
+uv run se-verify data/fixtures/bundles/valid/empty-bundle.json
 uv run se-verify data/fixtures/bundles/valid/minimal-judicial-record-bundle.json
 uv run se-verify data/fixtures/bundles/invalid/citation-dependency-collapse.json
 

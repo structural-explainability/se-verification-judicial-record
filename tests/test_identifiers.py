@@ -1,11 +1,11 @@
 """Tests for canonical requirement identifiers."""
 
-from se_verification_judicial_recordspec_config import SPEC_CONFIG
-from se_verification_judicial_recordutils.extractor_utils import (
+from se_verification_judicial_record.spec_config import SPEC_CONFIG
+from se_verification_judicial_record.utils.extractor_utils import (
     extract_identifier_notes,
 )
-from se_verification_judicial_recordutils.load_utils import load_text
-from se_verification_judicial_recordutils.path_utils import repo_root
+from se_verification_judicial_record.utils.load_utils import load_text
+from se_verification_judicial_record.utils.path_utils import repo_root
 
 
 def test_each_identifier_has_one_note() -> None:

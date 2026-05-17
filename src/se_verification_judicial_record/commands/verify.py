@@ -4,7 +4,7 @@ import argparse
 from pathlib import Path
 
 from se_verification_judicial_record.verifier.bundle_loader import load_bundle
-from se_verification_judicial_record.verifier.check_runner import run_all_checks
+from se_verification_judicial_record.verifier.check_runner import run_checks
 from se_verification_judicial_record.verifier.report_writer import (
     build_report,
     write_report,
@@ -31,7 +31,7 @@ def verify_main() -> int:
     args = parser.parse_args()
 
     bundle = load_bundle(args.bundle)
-    results = run_all_checks(bundle)
+    results = run_checks(bundle)
     report = build_report(bundle, results)
 
     output_path = args.output or _default_output_path(args.bundle, bundle.bundle_id)

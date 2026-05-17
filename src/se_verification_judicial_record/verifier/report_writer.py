@@ -75,6 +75,7 @@ def _failure_to_dict(failure: Failure) -> dict[str, Any]:
     """Convert a Failure to its JSON-serializable form."""
     out: dict[str, Any] = {
         "failure_condition": failure.failure_condition,
+        "record_id": failure.record_id,
         "records_involved": list(failure.records_involved),
     }
     if failure.details is not None:

@@ -56,7 +56,7 @@ def registered_checks() -> Sequence[CheckCallable]:
     )
 
 
-def run_all_checks(bundle: LoadedBundle) -> list[CheckResult]:
+def run_checks(bundle: LoadedBundle) -> list[CheckResult]:
     """Run all registered checks against the bundle and return results.
 
     Results are returned in execution order. A check that raises an

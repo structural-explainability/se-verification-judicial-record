@@ -1,0 +1,114 @@
+{
+  "schema": "se-verification-judicial-record-report-1",
+  "report_id": "svjr-report:0b766571-6598-47b7-815e-d6b2a5c52fef",
+  "generated_at": "2026-05-17T14:56:23.784961+00:00",
+  "verifier": {
+    "id": "se-verification-judicial-record",
+    "version": "0.1.1.dev0+d20260517"
+  },
+  "verified_bundle": {
+    "bundle_id": "jr-bundle:valid-empty",
+    "bundle_schema": "judicial-record-bundle-1",
+    "bundle_versions": {
+      "judicial_record": "0.1.0",
+      "accountable_record": "0.1.0",
+      "implementing_system": "0.1.0"
+    }
+  },
+  "summary": {
+    "checks_run": 8,
+    "checks_passed": 8,
+    "checks_failed": 0,
+    "checks_inapplicable": 0
+  },
+  "results": [
+    {
+      "check_id": "SVJR.CHECK.CONFORMANCE.AR",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CONFORMANCE.AR.REQUIRED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.CONFORMANCE.SE",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CONFORMANCE.SE.REQUIRED",
+        "AR.CONFORMANCE.SE.REQUIRED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.EXPORT_BUNDLE_INTEGRITY",
+      "check_class": "structural",
+      "derives_from": [
+        "AR.EXPORT.BUNDLE"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.RECORD_TYPE_DECLARED",
+      "check_class": "structural",
+      "derives_from": [
+        "AR",
+        "JR record-type identifiers"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.CITATION_DEPENDENCY_SEPARATION",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CITATION.RECORD",
+        "JR.DEPENDENCY.RECORD",
+        "JR.COLLAPSE.PROHIBITED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.CLAIM_HOLDING_SEPARATION",
+      "check_class": "structural",
+      "derives_from": [
+        "JR.CLAIM.RECORD",
+        "JR.HOLDING.RECORD",
+        "JR.COLLAPSE.PROHIBITED"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.SOURCE_TRACEABILITY",
+      "check_class": "structural",
+      "derives_from": [
+        "AR.SOURCE.RECORD",
+        "JR.SOURCE_SPAN.REFERENCE"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    },
+    {
+      "check_id": "SVJR.CHECK.VERSIONING",
+      "check_class": "structural",
+      "derives_from": [
+        "AR.VERSIONING",
+        "JR.VERSIONING"
+      ],
+      "outcome": "pass",
+      "records_examined": [],
+      "failures": []
+    }
+  ]
+}

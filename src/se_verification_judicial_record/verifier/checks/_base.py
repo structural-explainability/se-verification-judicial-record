@@ -37,6 +37,7 @@ class Failure:
     """
 
     failure_condition: str
+    record_id: str | None = None
     records_involved: tuple[str, ...] = ()
     details: str | None = None
 

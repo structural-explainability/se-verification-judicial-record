@@ -3,16 +3,16 @@
 from dataclasses import asdict
 import json
 
-from se_verification_judicial_recordexport import (
+from se_verification_judicial_record.export import (
     build_conformance_export,
     build_requirements_export,
     build_scope_exclusions_export,
     canonical_ids,
     export_all,
 )
-from se_verification_judicial_recordspec_config import SPEC_CONFIG
-from se_verification_judicial_recordutils.load_utils import load_fallback_version
-from se_verification_judicial_recordutils.path_utils import data_spec_path, repo_root
+from se_verification_judicial_record.spec_config import SPEC_CONFIG
+from se_verification_judicial_record.utils.load_utils import load_fallback_version
+from se_verification_judicial_record.utils.path_utils import data_spec_path, repo_root
 
 
 def test_conformance_export_contains_canonical_identifiers() -> None:
@@ -146,7 +146,7 @@ def test_scope_exclusions_export_is_non_empty() -> None:
     assert export.spec["id"] == SPEC_CONFIG.spec_id
     assert export.spec["version"] == version
     assert export.excluded
-    assert "domain vocabularies" in export.excluded
+    assert "legal advice" in export.excluded
 
 
 def test_scope_exclusions_include_expected_core_exclusions() -> None:
@@ -154,6 +154,6 @@ def test_scope_exclusions_include_expected_core_exclusions() -> None:
     root = repo_root()
     export = build_scope_exclusions_export(version="0.1.0", root=root)
 
-    assert "domain vocabularies" in export.excluded
-    assert "domain-specific ontologies" in export.excluded
-    assert "authority, legitimacy, obligation, or enforcement" in export.excluded
+    assert "legal advice" in export.excluded
+    for expected in ("legal advice", "binding authority", "judicial legitimacy"):
+        assert expected in export.excluded
